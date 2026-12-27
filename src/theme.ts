@@ -1,5 +1,3 @@
-// Every visual value lives here. Screens and components read from `theme`, never hardcode.
-
 export type ThemeName = 'light' | 'dark';
 
 // Change to 'dark' (then reload the app) to compare the two designs.
